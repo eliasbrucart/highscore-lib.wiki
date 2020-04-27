@@ -9,7 +9,7 @@ void addPlayerToScore(string namePlayer, int scorePoints)
 ```
 
 ```
-void removePlayerToScore(int posScore);
+void removePlayerToScore(int posScore)
 ```
 
 ```
